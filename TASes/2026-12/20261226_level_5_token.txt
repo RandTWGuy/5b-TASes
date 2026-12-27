@@ -1,0 +1,1 @@
+33:R RJ 5:R - 10:L - L - - L - L R R - 61:R LJ L L 8:- 6:L - 6:R RJ 15:R 8:L LJ 14:L - 8:R RJ 16:R - 12:L LJ 14:L - U 5:R RD 5:R 6:L 8:R L - 6:R L - 6:R RU 6:R RJ 22:R 2:L LD 6:- U - RU 10:- J 13:- 5:R L LJ 6:L
