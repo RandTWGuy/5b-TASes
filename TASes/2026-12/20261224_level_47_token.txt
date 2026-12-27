@@ -1,0 +1,1 @@
+LU R{4:[Z U Z - Z U]} RJ R{5:[U Z U - U Z - Z U -]} R{U Z U} 30:R RJ R{6:[U Z - Z U - U Z U -]} R{2:[Z U Z - Z U]} RJ R{[U Z - Z U - U Z U -]} 10:R 10:- R RJ R{4:[U Z - Z U - U Z U -]} R{2:[U Z - Z U - U Z U 3:-]} 16:- 3:R U Z - Z L 2:R 21:- L 19:- 17:R
